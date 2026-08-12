@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Nguyễn — Platform &amp; Software Engineer</title>
+  <desc id="desc">A dark professional banner with blue and cyan geometric accents.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#0b1f35"/>
+      <stop offset="1" stop-color="#102a43"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="18"/></filter>
+  </defs>
+  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+  <circle cx="1030" cy="50" r="180" fill="#0ea5e9" opacity=".12" filter="url(#glow)"/>
+  <circle cx="1130" cy="280" r="150" fill="#14b8a6" opacity=".10" filter="url(#glow)"/>
+  <g fill="none" stroke="#7dd3fc" stroke-opacity=".14">
+    <path d="M760 0 930 160 760 320M900 0l170 160-170 160M1040 0l160 150"/>
+    <path d="M820 0 990 160 820 320M960 0l170 160-170 160"/>
+  </g>
+  <rect x="72" y="70" width="58" height="6" rx="3" fill="url(#accent)"/>
+  <text x="72" y="145" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="-.8">NGUYỄN</text>
+  <text x="74" y="194" fill="#bae6fd" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="25" font-weight="500">Platform &amp; Software Engineer</text>
+  <text x="74" y="243" fill="#94a3b8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18">CI/CD  •  Backend  •  Mobile  •  AI-enabled systems</text>
+  <rect x="72" y="274" width="300" height="3" rx="1.5" fill="url(#accent)" opacity=".85"/>
+</svg>
